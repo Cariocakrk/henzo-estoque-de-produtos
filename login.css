@@ -8,7 +8,11 @@
 /* Fonte padrão */
 body {
   font-family: 'Roboto', sans-serif;
-  background: linear-gradient(135deg, #1f4068, #2980b9);
+  background: 
+    radial-gradient(circle at 50% 50%, transparent 0%, transparent 20%, rgba(0,0,0,0.2) 21%, transparent 22%, transparent 30%, rgba(0,0,0,0.2) 31%, transparent 32%, transparent 40%, rgba(0,0,0,0.2) 41%, transparent 42%),
+    repeating-conic-gradient(from 0deg at 50% 50%, transparent 0deg, transparent 15deg, rgba(0,0,0,0.2) 15.5deg, transparent 16deg, transparent 30deg),
+    linear-gradient(135deg, #E23636, #013C86);
+  background-size: cover;
   height: 100vh;
   display: flex;
   justify-content: center;
@@ -72,18 +76,20 @@ body {
 .login-container button {
   width: 100%;
   padding: 14px;
-  background: #2980b9;
-  border: none;
+  background: #E23636;
+  border: 2px solid #013C86;
   border-radius: 8px;
   color: white;
   font-weight: 700;
   font-size: 1.1rem;
   cursor: pointer;
-  transition: background-color 0.3s ease;
+  transition: background-color 0.3s ease, transform 0.2s ease;
 }
 
 .login-container button:hover {
-  background: #1f4068;
+  background: #B91C1C;
+  transform: scale(1.02);
+  box-shadow: 0 0 15px rgba(226, 54, 54, 0.6);
 }
 
 /* Link de cadastro */
